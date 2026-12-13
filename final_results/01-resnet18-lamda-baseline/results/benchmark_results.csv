@@ -1,0 +1,5 @@
+Split,Baseline (%),LAMDA (%),Delta (pp)
+Benign,99.31,99.53,+0.22
+Shadow,93.07,95.66,+2.59
+Natural Light,75.07,78.65,+3.59
+RP2 Patch,34.61,47.62,+13.02
